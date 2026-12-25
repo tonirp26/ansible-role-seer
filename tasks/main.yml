@@ -1,0 +1,3 @@
+---
+- name: Install seerr.
+  ansible.builtin.import_tasks: seerr_install.yml

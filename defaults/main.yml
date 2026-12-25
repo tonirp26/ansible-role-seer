@@ -1,0 +1,10 @@
+---
+# Variables for seerr installation.
+# pnpm version must match the "packageManager" field in seerr's package.json.
+seerr_pnpm_version: "10.24.0" 
+seerr_repository_url: "https://github.com/seerr-team/seerr.git"
+seerr_install_dir: "/opt/seerr"
+seerr_version: "3.5.2"
+seerr_systemd_template: seerr.service.j2
+seerr_config_template: seerr.conf.j2
+

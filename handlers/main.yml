@@ -1,0 +1,9 @@
+---
+- name: Reload systemd
+  ansible.builtin.systemd_service:
+    daemon_reload: true
+
+- name: Restart seerr
+  ansible.builtin.systemd_service:
+    name: seerr
+    state: restarted

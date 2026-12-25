@@ -1,0 +1,16 @@
+[Unit]
+Description=seerr Service
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=seerr
+EnvironmentFile=/etc/seerr/seerr.conf
+Environment=NODE_ENV=production
+Type=exec
+Restart=on-failure
+WorkingDirectory={{ seerr_install_dir }}
+ExecStart=/usr/bin/node dist/index.js
+
+[Install]
+WantedBy=multi-user.target
